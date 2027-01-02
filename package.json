@@ -1,0 +1,19 @@
+{
+  "name": "intro-music-bot",
+  "version": "1.0.0",
+  "description": "A Discord intro music bot for elaborate voice channel entrances, with custom audio uploads and configurable playback and join timestamps.",
+  "private": true,
+  "license": "ISC",
+  "engines": {
+    "node": "26.x"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.31.0",
+  "type": "module"
+}
