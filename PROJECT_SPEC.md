@@ -68,18 +68,34 @@ Server administrators will be able to place restrictions on who can use intro mu
 
 ## Technology stack
 
+### Application technologies
+
 | Component | Technology |
 | --- | --- |
 | Language and runtime | TypeScript, Node.js |
 | Discord integration | discord.js, @discordjs/voice |
 | Website and web backend | Next.js, React |
 | Authentication | Auth.js, Discord OAuth2 |
+| Runtime validation | Zod |
+| Structured logging | Pino |
 | Database | PostgreSQL |
 | Database access and migrations | Drizzle ORM, Drizzle Kit |
 | Audio inspection and processing | FFprobe, FFmpeg |
 | Audio encoding | Opus |
 | Object storage | Cloudflare R2 |
-| Deployment | Docker, Linux VPS |
+| Deployment | Docker, Docker Compose, Linux VPS |
+
+### Development tooling
+
+| Component | Technology |
+| --- | --- |
+| Package management and monorepo | pnpm workspaces |
+| Linting | ESLint |
+| Formatting | Prettier |
+| Automated testing | Vitest |
+| Version control | Git, GitHub |
+| Commit convention | Conventional Commits |
+| CI/CD | GitHub Actions |
 
 ## Architecture
 
